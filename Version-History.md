@@ -1,3 +1,17 @@
+## [1.6.2] - 2026-01
+### Added
+- Color themes: Save selected colors as theme, switch and manage themes, export, and import themes from file
+- Select colors with HEX
+
+### Improved
+- Prompt for updating app when new version is available
+- Service worker will now update cache when new version is installed
+
+### Fixed
+- Color-pickers no longer clickable outside box
+
+---
+
 ## [1.6.1] - 2026-01
 ### Added
 - Hover on buttons
