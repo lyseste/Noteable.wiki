@@ -1,10 +1,10 @@
 ## [1.6.3] - 2026-01
 ### Added
 - Themes are now editable directly without creating a new theme, simply change the desired colors and click "Apply to current theme"
-- New themes now included by default, old theme redesigned to new dark theme, added a light theme
+- New themes now included by default, old default theme replaced by a new dark theme, added a light theme
 
 ### Improved
-- Reapply colors from a theme without switch to a different theme and then back by using the "Reapply theme" button
+- Reapply colors from a theme, without having to switch to a different theme and then back again, by using the "Reapply theme" button
 - "Add theme" is now "Create new theme" to better reflect it's function, moved to bottom of page
 
 ### Fixed
