@@ -1,11 +1,23 @@
+## [1.6.3] - 2026-01
+### Added
+- Themes are now editable directly without creating a new theme, simply change the desired colors and click "Apply to current theme"
+- New themes now included by default, old theme redesigned to new dark theme, added a light theme
+
+### Improved
+- Reapply colors from a theme without switch to a different theme and then back by using the "Reapply theme" button
+- "Add theme" is now "Create new theme" to better reflect it's function, moved to bottom of page
+
+### Fixed
+- Imported themes are now applied upon import
+- Selected colors persist even if not saved as a theme
+
+---
+
 ## [1.6.2] - 2026-01
 ### Added
 - Color themes: Save selected colors as theme, switch and manage themes, export, and import themes from file
 - Select colors with HEX
-
-### Improved
 - Prompt for updating app when new version is available
-- Service worker will now update cache when new version is installed
 
 ### Fixed
 - Color-pickers no longer clickable outside box
@@ -13,8 +25,8 @@
 ---
 
 ## [1.6.1] - 2026-01
-### Added
-- Hover on buttons
+### Improved
+- Hover effects on buttons
 
 ### Fixed
 - Removed static css colors and replaced with variables
