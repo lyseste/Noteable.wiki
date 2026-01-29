@@ -1,3 +1,11 @@
+## [1.7.0] - 2026-02
+### Added
+- Paste images into the current tab directly from clipboard
+- Resize images by dragging the handle on the right
+- Image size persists in browser memory, and is included when exporting and importing backups
+
+---
+
 ## [1.6.3] - 2026-01
 ### Added
 - Themes are now editable directly without creating a new theme, simply change the desired colors and click "Apply to current theme"
@@ -11,7 +19,6 @@
 - Imported themes are now applied upon import
 - Selected colors persist even if not saved as a theme
 
----
 
 ## [1.6.2] - 2026-01
 ### Added
@@ -22,7 +29,6 @@
 ### Fixed
 - Color-pickers no longer clickable outside box
 
----
 
 ## [1.6.1] - 2026-01
 ### Improved
@@ -32,7 +38,6 @@
 - Removed static css colors and replaced with variables
 - Fixed linear gradients
 
----
 
 ## [1.6.0] - 2026-01
 ### Added
