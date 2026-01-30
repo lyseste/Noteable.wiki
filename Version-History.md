@@ -1,3 +1,15 @@
+## [1.7.1] - 2026-02
+### Improved
+- Toggle button in settings to decide whether clear tab button should remove images or not
+- Toggle button in settings to enable experimental features
+
+### Added
+- (Experimental) Template field which allows user to input template text with other text fields as variables to output complete text
+- Use input variables like $(FieldName) to input data from another field into the template
+- Use parameters like $(Tab.FieldName) to specify a field from another tab
+- Use parameters like $(FieldName|csv) to convert a list from a note field into comma separated values
+- [Read more about how to use template fields here.](https://github.com/lyseste/Noteable/wiki/Home)
+
 ## [1.7.0] - 2026-02
 ### Added
 - Paste images into the current tab directly from clipboard
