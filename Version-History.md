@@ -1,4 +1,9 @@
-## [1.7.1] - 2026-02
+## [1.7.2] - 2026-02
+### Added
+- Custom delimiter parameter for template fields, `$(FieldName|join:)` allows you to set anything after `join:` as a delimiter to separate values from a list
+- [Read more about how to use template fields here.](https://github.com/lyseste/Noteable/wiki/Home)
+
+## [1.7.1] - 2026-01
 ### Improved
 - Toggle button in settings to decide whether clear tab button should remove images or not
 - Toggle button in settings to enable experimental features
@@ -10,7 +15,7 @@
 - Use parameters like `$(FieldName|csv)` to convert a list from a note field into comma separated values
 - [Read more about how to use template fields here.](https://github.com/lyseste/Noteable/wiki/Home)
 
-## [1.7.0] - 2026-02
+## [1.7.0] - 2026-01
 ### Added
 - Paste images into the current tab directly from clipboard
 - Resize images by dragging the handle on the right
