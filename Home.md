@@ -18,4 +18,4 @@ Use `$(FieldName|csv)` to convert a note field into comma separated values.
 
 Use `$(FieldName|lines)` to convert comma separated values into a list.
 
-Use `$(FieldName|join:,)` to set a custom delimiter to join values from a list. In this example, putting comma after `join:` will separate each listed value with comma, just like the `csv` parameter.
+Use `$(FieldName|join:)` to set a custom delimiter to join values from a list. Anything after `join:` will be used as a delimiter, so `join:,` will separate each listed value with comma, just like the `csv` parameter.
