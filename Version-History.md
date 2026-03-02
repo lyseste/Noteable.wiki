@@ -1,3 +1,12 @@
+## [1.7.3] - 2026-03
+### Added
+- Custom delimiter `lines` option, `split:` allows you to set a custom delimiter to split a string into lines
+
+### Improved
+- Template field helper replaced with button link to wiki
+
+Release notes will only be posted in [Releases](https://github.com/lyseste/Noteable/releases) going forward.
+
 ## [1.7.2] - 2026-02
 ### Added
 - Custom delimiter parameter for template fields, `$(FieldName|join:)` allows you to set anything after `join:` as a delimiter to separate values from a list
