@@ -18,7 +18,7 @@ You can format the input values using parameters. Currently the supported parame
 
 * Use `$(FieldName|lines)` to convert a comma separated string into a list.
 
-  * `csv` and `lines` are essentially deprecated with the addition of `join:` and `split`:, but can still be used for simplicity.
+  * `csv` and `lines` are essentially deprecated with the addition of `join:` and `split:`, but can still be used for simplicity.
 
 * Use `$(FieldName|join:)` to set a custom delimiter to join values from a list, into a string. Anything after `join:` will be used as a delimiter, so `join:,` will separate each listed value with comma, just like `csv`.
 
